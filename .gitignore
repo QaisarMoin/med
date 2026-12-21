@@ -1,0 +1,29 @@
+graphify-out/
+config.bat
+node_modules
+dist/
+dist.zip
+Client/dist/
+Client/dist.zip
+coverage/
+Server/coverage/
+AUDIT.md
+.env
+.env.*
+!.env.example
+*.sql.gz
+*.bak
+Old build/
+*.zip
+Server/debug.log
+
+# Ignore test files (new/untracked)
+Client/src/tests/
+Server/tests/
+*.test.js
+*.test.jsx
+
+# Never ignore migration / SQL files
+!*.sql
+!Server/migrations/
+!Server/database/

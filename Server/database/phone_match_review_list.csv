@@ -1,0 +1,4 @@
+Clinic_ID,Phone_Normalized,Patient_ID_1,Name_1,DOB_1,Code_1,Patient_ID_2,Name_2,DOB_2,Code_2,Review_Reason
+3,"9302300834",3,"Ashish Dubey","2025-03-18","P3-00003",4,"Test","2000-04-11","P3-00004","Shared phone (9302300834) with different name or DOB: ""Ashish Dubey"" (DOB: 2025-03-18) vs ""Test"" (DOB: 2000-04-11)"
+3,"9302300834",3,"Ashish Dubey","2025-03-18","P3-00003",5,"Test Today","2021-03-11","P3-00005","Shared phone (9302300834) with different name or DOB: ""Ashish Dubey"" (DOB: 2025-03-18) vs ""Test Today"" (DOB: 2021-03-11)"
+3,"9302300834",4,"Test","2000-04-11","P3-00004",5,"Test Today","2021-03-11","P3-00005","Shared phone (9302300834) with different name or DOB: ""Test"" (DOB: 2000-04-11) vs ""Test Today"" (DOB: 2021-03-11)"

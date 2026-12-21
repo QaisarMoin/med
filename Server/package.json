@@ -1,0 +1,57 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "MedBrainix Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon --ignore uploads/ --ignore *.log index.js",
+    "test": "jest --runInBand --forceExit --coverage",
+    "test:watch": "jest --runInBand --watchAll",
+    "generateDoc": "node swagger.js"
+  },
+  "keywords": [
+    "doctor",
+    "voice",
+    "assistant",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.12",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.3.2",
+    "express-session": "^1.17.3",
+    "form-data": "^4.0.5",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment-timezone": "^0.6.6",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.0",
+    "mysql2": "^3.6.5",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.11",
+    "passport": "^0.6.0",
+    "passport-google-oauth20": "^2.0.0",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^25.16.0",
+    "razorpay": "^2.9.6",
+    "sharp": "^0.35.5",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.3.0",
+    "jest": "^30.3.0",
+    "jest-mock": "^30.3.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^7.2.2",
+    "swagger-autogen": "^2.23.7"
+  }
+}
